@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/RayznGames/BicycleSystem/URP/Scenes/BicycleScene_URP.unity
+    guid: 52f1b87deb02d3d4eafa0f0c179b4db1
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/BeyondTheRoad.unity
+    guid: a2814ee8aa0fd4b1495415c84deaddab
+  - enabled: 1
+    path: Assets/Scenes/LevelSelection.unity
+    guid: ebe4da8e5a9a24ab6a55c4b4e9d78b31
+  - enabled: 1
+    path: Assets/Scenes/VehicleShop.unity
+    guid: 4292dfd0fea804737bb649e03d7b02c2
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
